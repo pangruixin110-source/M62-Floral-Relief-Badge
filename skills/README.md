@@ -39,39 +39,37 @@
 
 ## 项目图解
 
-[七页图解 PDF](M62-guide.pdf) · [复制 Codex / WorkBuddy 部署指令](deploy.txt)
+[八页手机图解 PDF](M62-guide.pdf) · [复制 Codex / WorkBuddy 部署指令](deploy.txt)
 
-### [发束与月牙，谁在前面](badge-hair-vectorization/SKILL.md)
+这套技能把原画中的遮挡、勾边与饰品拆成可检查的建模任务。输入原图、尺寸和工艺条件，配合建模软件交付浮雕网格、图纸和用料表。M62 目前可交厂家评审，开模前须确认厚度。
 
-沿左侧长发追踪金边。月牙下段被发束遮挡时，刻线也应在交界处停住。
+### 原图和厂家输入条件
 
-![M62 方案册第 8 页，发束与月牙，谁在前面](figures/mobile-2.jpg)
+![原图和厂家输入条件](figures/mobile-2.jpg)
 
-### [衣服上的四边形为什么不规则](badge-garment-vectorization/SKILL.md)
+### 七组图层与前后遮挡
 
-观察肩部到胸口的网格方向。衣料随姿态拉伸，分格也应转向，遇到花瓣时中断。
+![七组图层与前后遮挡](figures/mobile-3.jpg)
 
-![M62 方案册第 10 页，衣服上的四边形为什么不规则](figures/mobile-3.jpg)
+### 面部边界修订
 
-### [下颌与领口共用一条边界](badge-portrait-vectorization/SKILL.md)
+![面部边界修订](figures/mobile-4.jpg)
 
-左图下巴混入细碎金边。右图让肤色、阴影和轮廓共用曲线，保留眼尾与睫毛。
+### 衣纹与花瓣雕刻
 
-![M62 方案册第 14 页，下颌与领口共用一条边界](figures/mobile-4.jpg)
+![衣纹与花瓣雕刻](figures/mobile-5.jpg)
 
-### [关掉颜色，检查三处刻线](badge-reference-audit/SKILL.md)
+### 裸件刻线对比
 
-上下对照左肩断线、长叶下方的多余分隔和百合内勾边。检查相邻区域是否被误改。
+![裸件刻线对比](figures/mobile-6.jpg)
 
-![M62 方案册第 18 页，关掉颜色，检查三处刻线](figures/mobile-5.jpg)
+### 双尺寸标准钻选型
 
-### [从一片花瓣检查到整枚裸件](badge-floral-vectorization/SKILL.md)
+![双尺寸标准钻选型](figures/mobile-7.jpg)
 
-先看右图花瓣内沿和叶尖，再回到左图核对所有花朵。斜光下也要看得见连续的细边。
+### 模型和加工文件交付
 
-![M62 方案册第 19 页，从一片花瓣检查到整枚裸件](figures/mobile-6.jpg)
-
-![安装示例](figures/mobile-7.jpg)
+![模型和加工文件交付](figures/mobile-8.jpg)
 
 ## 可直接使用的提示词
 
