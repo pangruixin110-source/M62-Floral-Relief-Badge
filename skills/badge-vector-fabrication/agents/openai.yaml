@@ -1,0 +1,3 @@
+interface:
+  display_name: "徽章转矢量加工文件"
+  short_description: "将分层徽章图转为带材质和局部剖面的 Rhino 加工图"

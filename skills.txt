@@ -1,0 +1,13 @@
+skills/badge-design-atlas-layout/SKILL.md
+skills/badge-floral-vectorization/SKILL.md
+skills/badge-garment-vectorization/SKILL.md
+skills/badge-hair-vectorization/SKILL.md
+skills/badge-material-color-map/SKILL.md
+skills/badge-metal-base/SKILL.md
+skills/badge-ornament-vectorization/SKILL.md
+skills/badge-portrait-vectorization/SKILL.md
+skills/badge-print-outlines/SKILL.md
+skills/badge-reference-audit/SKILL.md
+skills/badge-stem-leaf-vectorization/SKILL.md
+skills/badge-vector-fabrication/SKILL.md
+skills/rhino-badge-three-views/SKILL.md

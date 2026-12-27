@@ -2,9 +2,15 @@
 
 从一张 AI 概念图到两种尺寸的浮雕模型。沿着发丝、花瓣和衣褶，可以看到彩色插画怎样转化成裸件上可辨识的起伏和刻线。
 
-![从左至右为概念图、R25 分色稿、R29 裸件](assets/story.jpg)
+![从左至右为概念图、R25 分色工作稿、R29 裸件](assets/story.jpg)
 
 [完整设计册 · 25 页](design/M62-R29-Complete.pdf) · [修改详图](design/R29-details.pdf) · [分层与版本](docs/process.md) · [制造核对](docs/fabrication.md)
+
+## 徽章设计 Skills
+
+[13 项技能与使用说明](skills/README.md) · [安装清单](skills.txt) · [R29 验收要点](skills/badge-vector-fabrication/references/r29.md)
+
+将 `skills/` 下的技能文件夹一起复制到项目的 `.agents/skills/`。从 [分层与浮雕](skills/badge-vector-fabrication/SKILL.md) 开始，按需选择人物、花卉、饰件与材质专项，最后用 [Rhino 三视图](skills/rhino-badge-three-views/SKILL.md) 和 [方案册排版](skills/badge-design-atlas-layout/SKILL.md) 交付。运行 `python3 smoke.py` 可检查技能索引、链接和两款示例模型。
 
 ## 选择模型
 

@@ -1,0 +1,5 @@
+# Only for R23 and R25 regression checks
+numpy
+Pillow
+trimesh
+scipy
