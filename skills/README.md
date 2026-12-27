@@ -2,6 +2,10 @@
 
 13 项技能以同级目录组织。先读[总流程](badge-vector-fabrication/SKILL.md)，再按部件选择专项。每个目录中的 SKILL.md 描述操作与验收方法。建模、渲染需要另备相应软件和可访问的工程文件。
 
+[9∶16 手机图解](M62-guide.pdf) · [部署指令 TXT](deploy.txt)
+
+![封面](figures/mobile-1.jpg)
+
 ## 安装与输入
 
 1. 下载仓库并解压。使用 Codex 时，在目标项目根目录创建 `.agents/skills/`，把本目录下的 13 个技能文件夹直接复制进去，保留内部目录。在新会话中输入 `$badge-vector-fabrication`。其他支持 SKILL.md 的工具可按其技能目录规则安装。
@@ -32,6 +36,42 @@
 - [材质分色](badge-material-color-map/SKILL.md)　统一色板，分离材质反光与实际色块。
 - [Rhino 三视图](rhino-badge-three-views/SKILL.md)　按款标注外形、厚度和正投影视图。
 - [方案册排版](badge-design-atlas-layout/SKILL.md)　编排分层、局部对照、钻位和剖面，检查图号与页码。
+
+## 项目图解
+
+[七页图解 PDF](M62-guide.pdf) · [复制 Codex / WorkBuddy 部署指令](deploy.txt)
+
+### [发束与月牙，谁在前面](badge-hair-vectorization/SKILL.md)
+
+沿左侧长发追踪金边。月牙下段被发束遮挡时，刻线也应在交界处停住。
+
+![M62 方案册第 8 页，发束与月牙，谁在前面](figures/mobile-2.jpg)
+
+### [衣服上的四边形为什么不规则](badge-garment-vectorization/SKILL.md)
+
+观察肩部到胸口的网格方向。衣料随姿态拉伸，分格也应转向，遇到花瓣时中断。
+
+![M62 方案册第 10 页，衣服上的四边形为什么不规则](figures/mobile-3.jpg)
+
+### [下颌与领口共用一条边界](badge-portrait-vectorization/SKILL.md)
+
+左图下巴混入细碎金边。右图让肤色、阴影和轮廓共用曲线，保留眼尾与睫毛。
+
+![M62 方案册第 14 页，下颌与领口共用一条边界](figures/mobile-4.jpg)
+
+### [关掉颜色，检查三处刻线](badge-reference-audit/SKILL.md)
+
+上下对照左肩断线、长叶下方的多余分隔和百合内勾边。检查相邻区域是否被误改。
+
+![M62 方案册第 18 页，关掉颜色，检查三处刻线](figures/mobile-5.jpg)
+
+### [从一片花瓣检查到整枚裸件](badge-floral-vectorization/SKILL.md)
+
+先看右图花瓣内沿和叶尖，再回到左图核对所有花朵。斜光下也要看得见连续的细边。
+
+![M62 方案册第 19 页，从一片花瓣检查到整枚裸件](figures/mobile-6.jpg)
+
+![安装示例](figures/mobile-7.jpg)
 
 ## 可直接使用的提示词
 

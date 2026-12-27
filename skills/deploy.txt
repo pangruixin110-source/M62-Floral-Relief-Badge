@@ -1,0 +1,10 @@
+M62  |  选择对应工具，将标题下的一整段复制到新项目会话。
+
+01   Codex
+请在当前项目部署 M62 的 13 个徽章设计技能。来源为 https://github.com/pangruixin110-source/M62-Floral-Relief-Badge 。读取 main 分支的 skills.txt 和 skills/README.md，记录提交号。按清单取得 13 个技能目录，保留 references、agents、scripts 和相对路径。将这 13 个目录并列放在项目根目录的 .agents/skills/ 中，避免多套一层 skills。只安装技能，跳过完全相同的文件，遇到同名不同内容先列出冲突并保留原件。不要运行下载的脚本或修改模型。核对 13 个 SKILL.md 的名称与相对链接，报告安装位置、实际识别数、冲突及是否需重开会话。若只能核对文件，请明确标注尚未验证加载。
+
+02   WorkBuddy
+请在当前项目部署 M62 的 13 个徽章设计技能。来源为 https://github.com/pangruixin110-source/M62-Floral-Relief-Badge 。读取 main 分支的 skills.txt 和 skills/README.md，记录提交号。按清单取得 13 个技能目录，保留 references、agents、scripts 和相对路径。先从当前 WorkBuddy 版本的技能管理或官方说明确认项目技能目录或本地导入方式，优先使用项目级安装。若只能手动导入或无法确认路径，将技能放在当前项目的 M62-import/ 下，列出导入步骤并标为待导入，不要猜测系统目录。只安装技能，跳过完全相同的文件，遇到同名不同内容先列出冲突并保留原件。不要运行下载的脚本或修改模型。核对 13 个 SKILL.md 的名称与相对链接，报告安装位置、实际识别数、冲突及是否需重开会话。若只能核对文件，请明确标注尚未验证加载。
+
+03   首次试用（先附上仓库 design/M62-R29-Complete.pdf）
+请使用 badge-reference-audit，对照方案册第 18 页上下两排，分别说明左肩衣纹、右下长叶和百合内勾边的变化。只列可见证据和还需检查的部位，不修改文件。
