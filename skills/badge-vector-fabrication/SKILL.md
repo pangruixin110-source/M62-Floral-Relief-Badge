@@ -19,6 +19,40 @@ description: 将分层 PSD、原图或已有徽章 Rhino 模型转为可编辑�
 
 
 
+## 浮雕必检流程（首次建模和改版均执行）
+
+1. **先列部件。** 对照确认稿按每款建立清单，记录部件编号、来源、图层、对象名、遮挡顺序、承托对象和加工方式。人物徽章逐项核对头发（前后发束）、身体（脸、颈、服装及领片）、装饰（花叶、饰带、星饰等）、水钻（钻体与镶座分开）、眼睛、背景与支撑。按实际图案增补，缺项写明依据。可见眼部必须执行[眼部提线与雕刻](../badge-portrait-vectorization/SKILL.md)。
+2. **逐件雕刻。** 每个部件先保存独立可编辑母线、面或刀体，再生成对应几何，按清单命名。局部高度场限于单件内部。禁止整图共用一张高度图直接生成主体后再按颜色拆层。保留独立分层母版，合件从副本生成，活动件和参考钻体按装配关系单独处理。
+3. **合并前回读。** 逐款重开分层 3DM，按清单匹配真实对象，输出层名、对象名、ID、包围盒和几何有效性。逐组独显并隐藏，关贴图确认轮廓和起伏；对负刻刀体检查切削前后剖面。空层、重复整件占位、只有颜色或缺少独立编辑源均退回分件步骤。仅有合件时标记缺少母版并重建所需部件。
+4. **合并后再验。** 逐件检查承托至主体的连续路径，重点查小星、睫尖和镶座，排除仅点线相触。逐款回读加工件，按预期活动件数量核对连通体、闭合、自交、外形、厚度及局部细节。附分件清单、独显图、接触检查与回读结果。任一项未核验不得标为通过。
+
+回归反例：R05 仅有 Body 和 Drop，整件闭合也无法证明人物分件完成。以下为分层母版初筛，运行 `python3 check_parts.py 分层.3dm 清单.csv`，依赖 rhino3dm。清单须从设计阶段独立维护，按款列出所有预期几何的 Layer、Object 两列，使用唯一组合。初筛通过后仍须执行上述视觉与结构检查。
+
+```python
+import csv, sys, rhino3dm as rh
+from collections import Counter
+doc = rh.File3dm.Read(sys.argv[1])
+if doc is None:
+    sys.exit("无法读取母版")
+with open(sys.argv[2], encoding="utf-8-sig", newline="") as f:
+    expected = Counter((r["Layer"], r["Object"]) for r in csv.DictReader(f))
+if not expected or any(n != 1 or not all(k) for k, n in expected.items()):
+    sys.exit("清单为空、重名或缺少名称")
+layers = {l.Index: l.Name for l in doc.Layers}
+actual = Counter()
+for obj in doc.Objects:
+    a = obj.Attributes
+    key = (layers.get(a.LayerIndex), a.Name)
+    if key in expected:
+        g = obj.Geometry
+        if not g.IsValid or not isinstance(g, (rh.Mesh, rh.Brep, rh.Curve, rh.Surface, rh.Extrusion)):
+            sys.exit(f"无效或非预期几何 {key}")
+        actual[key] += 1
+if actual != expected:
+    sys.exit(f"缺失 {expected-actual} 重复 {actual-expected}")
+print("清单匹配", len(actual))
+```
+
 ## 专项技能
 
 - 衣身三色四边形、黑领、白色分格与衣料遮挡，读[徽章服饰设计](../badge-garment-vectorization/SKILL.md)。
